@@ -12,16 +12,13 @@ Node.js / Shell / 跨平台工具开发
 
 ## 🚀 Projects
 
-### 🔧 JackBoot - 跨平台Spring Boot项目脚手架
+### 🔧 
 > 「一键生成标准化项目骨架，告别重复初始化工作」  
-- **技术栈**：Node.js + child_process + fs + 命令行交互  
+- **技术栈**：N
 - **核心功能**：  
-  ✅ 跨平台支持（Windows/macOS/Linux），通过简单交互配置项目信息（groupId、artifactId、依赖选型）  
-  ✅ 自动生成完整目录结构（Controller/Service/Mapper/Config）及基础配置（application.yml、MyBatis配置）  
-  ✅ 内置常用依赖组合（Web、ORM、缓存、消息队列等），支持按需勾选  
-  ✅ 减少80%项目初始化时间，统一团队项目规范  
-- **在线体验**：[npmjs.com/package/jackboot](https://www.npmjs.com/package/jackboot)  
-- **源码地址**：[github.com/Coffer99/jackboot](https://github.com/Coffer99/jackboot) 「替换成你的JackBoot仓库地址」  
+
+- **在线体验**：
+
 
 ---
 
